@@ -5,7 +5,7 @@ Repositório público com skills do Hermes Agent organizadas para reutilização
 ## Conteúdo
 
 - Catálogo em Markdown: [SKILLS-CATALOG.md](SKILLS-CATALOG.md)
-- Total de skills versionadas: **218**
+- Total de skills versionadas: **264**
 
 ## Estrutura
 

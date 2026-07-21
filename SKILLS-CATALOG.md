@@ -2,19 +2,25 @@
 
 Gerado automaticamente a partir dos `SKILL.md` deste repositório.
 
-Total de skills: **218**
+Total de skills: **264**
 
 ## Categorias
 
 | Categoria | Quantidade |
 |---|---:|
 | `apple` | 4 |
-| `autonomous-ai-agents` | 7 |
+| `autonomous-ai-agents` | 8 |
+| `brandkit` | 1 |
+| `claudeception` | 1 |
+| `claudeception/.claude/skills` | 1 |
+| `claudeception/examples` | 3 |
 | `computer-use` | 1 |
 | `creative` | 16 |
 | `curso-hermes` | 71 |
 | `data-science` | 1 |
-| `devops` | 5 |
+| `design-taste-frontend` | 1 |
+| `design-taste-frontend-v1` | 1 |
+| `devops` | 12 |
 | `dogfood` | 1 |
 | `email` | 1 |
 | `expo-mobile-dev` | 1 |
@@ -23,14 +29,23 @@ Total de skills: **218**
 | `fastapi-expert` | 1 |
 | `figma` | 1 |
 | `forumtelecom` | 35 |
+| `full-output-enforcement` | 1 |
 | `github` | 8 |
+| `gpt-taste` | 1 |
 | `hermes-desktop-plugins` | 1 |
+| `high-end-visual-design` | 1 |
+| `image-to-code` | 1 |
+| `imagegen-frontend-mobile` | 1 |
+| `imagegen-frontend-web` | 1 |
+| `industrial-brutalist-ui` | 1 |
 | `media` | 4 |
+| `minimalist-ui` | 1 |
 | `mlops` | 1 |
 | `mlops/evaluation` | 2 |
 | `mlops/inference` | 2 |
 | `mlops/models` | 2 |
 | `note-taking` | 3 |
+| `playwright-skill` | 6 |
 | `postgres-best-practices` | 1 |
 | `powerbi-expert` | 1 |
 | `powerbi-modeling` | 1 |
@@ -43,11 +58,14 @@ Total de skills: **218**
 | `react-native-clean-pattern` | 1 |
 | `react-native-clean-pattern/.agents/skills` | 1 |
 | `react-native-logs-cli` | 1 |
+| `redesign-existing-projects` | 1 |
 | `research` | 5 |
 | `security-audit` | 1 |
 | `smart-home` | 1 |
 | `social-media` | 1 |
-| `software-development` | 9 |
+| `software-development` | 11 |
+| `stitch-design-taste` | 1 |
+| `superpowers` | 12 |
 | `tiangong-wps-ppt-automation` | 1 |
 | `ux` | 1 |
 | `winui-app` | 1 |
@@ -66,8 +84,15 @@ Total de skills: **218**
 | [`hermes-agent`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/hermes-agent/SKILL.md) | `autonomous-ai-agents` | Configure, extend, or contribute to Hermes Agent. |
 | [`hermes-gateway-operations`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/hermes-gateway-operations/SKILL.md) | `autonomous-ai-agents` | Operate and troubleshoot Hermes Agent gateway services for messaging platforms such as Telegram, including systemd install, manual-process conflicts, and verification. |
 | [`hermes-local-llm-ops`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/hermes-local-llm-ops/SKILL.md) | `autonomous-ai-agents` | Configure and verify Hermes Agent profiles that run fully local/offline against Ollama or another OpenAI-compatible local LLM endpoint. |
+| [`multi-model-consultant-setup`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/multi-model-consultant-setup/SKILL.md) | `autonomous-ai-agents` | Configure multi-model consultant/advisor workflows where multiple LLM providers answer simultaneously and an aggregator produces the final response. Includes Hermes MoA setup patterns and credential-safe provider onboard... |
 | [`opencode`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/opencode/SKILL.md) | `autonomous-ai-agents` | Delegate coding to OpenCode CLI (features, PR review). |
 | [`token-economy`](.hermes/profiles/manutencao/skills/autonomous-ai-agents/token-economy/SKILL.md) | `autonomous-ai-agents` | Use when the user asks to reduce token usage, avoid long reports, keep Hermes concise, summarize large context, optimize prompts/skills, or work in a token/cost-sensitive way. Enforces concise Portuguese output, source-f... |
+| [`brandkit`](.hermes/profiles/manutencao/skills/brandkit/SKILL.md) | `brandkit` | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultu... |
+| [`claudeception`](.hermes/profiles/manutencao/skills/claudeception/SKILL.md) | `claudeception` | Claudeception is a continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /claudeception command to review session learnings, (2) "save this as a skill" or "extract a skill from thi... |
+| [`continuous-learning`](.hermes/profiles/manutencao/skills/claudeception/.claude/skills/continuous-learning/SKILL.md) | `claudeception/.claude/skills` | Continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /continuous-learning command to review session learnings, (2) "save this as a skill" or "extract a skill from this", (3) "what... |
+| [`nextjs-server-side-error-debugging`](.hermes/profiles/manutencao/skills/claudeception/examples/nextjs-server-side-error-debugging/SKILL.md) | `claudeception/examples` | Debug getServerSideProps and getStaticProps errors in Next.js. Use when: (1) Page shows generic error but browser console is empty, (2) API routes return 500 with no details, (3) Server-side code fails silently, (4) Erro... |
+| [`prisma-connection-pool-exhaustion`](.hermes/profiles/manutencao/skills/claudeception/examples/prisma-connection-pool-exhaustion/SKILL.md) | `claudeception/examples` | Fix Prisma "Too many connections" and connection pool exhaustion errors in serverless environments (Vercel, AWS Lambda, Netlify). Use when: (1) Error "P2024: Timed out fetching a new connection from the pool", (2) Postgr... |
+| [`typescript-circular-dependency`](.hermes/profiles/manutencao/skills/claudeception/examples/typescript-circular-dependency/SKILL.md) | `claudeception/examples` | Detect and resolve TypeScript/JavaScript circular import dependencies. Use when: (1) "Cannot access 'X' before initialization" at runtime, (2) Import returns undefined unexpectedly, (3) "ReferenceError: Cannot access X b... |
 | [`computer-use`](.hermes/profiles/manutencao/skills/computer-use/SKILL.md) | `computer-use` | Drive the user's desktop in the background — clicking, typing, scrolling, dragging — without stealing the cursor, keyboard focus, or switching virtual desktops / Spaces. Cross-platform: macOS, Windows, Linux. Works with ... |
 | [`architecture-diagram`](.hermes/profiles/manutencao/skills/creative/architecture-diagram/SKILL.md) | `creative` | Dark-themed SVG architecture/cloud/infra diagrams as HTML. |
 | [`ascii-art`](.hermes/profiles/manutencao/skills/creative/ascii-art/SKILL.md) | `creative` | ASCII art: pyfiglet, cowsay, boxes, image-to-ascii. |
@@ -157,11 +182,20 @@ Total de skills: **218**
 | [`testing-quality-gates`](.hermes/profiles/manutencao/skills/curso-hermes/testing-quality-gates/SKILL.md) | `curso-hermes` | Use quando o aluno implementar feature/correção e precisar provar que funciona. Define gates de qualidade: teste mínimo, build, lint, E2E quando aplicável, regressão e evidência real de execução. |
 | [`vibe-coding-starter`](.hermes/profiles/manutencao/skills/curso-hermes/vibe-coding-starter/SKILL.md) | `curso-hermes` | Use quando o aluno quiser transformar uma ideia vaga em um sistema funcional com Hermes Agent. Define fluxo de vibe coding seguro: intenção, escopo, arquitetura mínima, fatias verticais, implementação, teste, revisão e v... |
 | [`jupyter-live-kernel`](.hermes/profiles/manutencao/skills/data-science/jupyter-live-kernel/SKILL.md) | `data-science` | Iterative Python via live Jupyter kernel (hamelnb). |
+| [`design-taste-frontend`](.hermes/profiles/manutencao/skills/design-taste-frontend/SKILL.md) | `design-taste-frontend` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, a... |
+| [`design-taste-frontend-v1`](.hermes/profiles/manutencao/skills/design-taste-frontend-v1/SKILL.md) | `design-taste-frontend-v1` | The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you ... |
 | [`grafana-zabbix-dashboard-replication`](.hermes/profiles/manutencao/skills/devops/grafana-zabbix-dashboard-replication/SKILL.md) | `devops` | Replicate and troubleshoot Grafana dashboards backed by Zabbix, especially bulk cloning dashboards across hosts while preserving backups and diagnosing No data panels. |
 | [`grafana-zabbix-embarcados-replication`](.hermes/profiles/manutencao/skills/devops/grafana-zabbix-embarcados-replication/SKILL.md) | `devops` | Replicate and troubleshoot Grafana Embarcados dashboards backed by Zabbix, especially CA-01-style dashboard clones, per-dashboard TMU/SWITCH mapping, Siklu collector configs, RSSI Chain3, modulation mappings, and safe ba... |
 | [`linux-networkmanager-ops`](.hermes/profiles/manutencao/skills/devops/linux-networkmanager-ops/SKILL.md) | `devops` | Configure Linux network interfaces safely with NetworkManager/nmcli, including static IP profiles, VLANs, routes, DNS, autoconnect/down profiles, duplicate-address checks, and validation without losing remote access. |
+| [`linux-remote-access-maintenance`](.hermes/profiles/manutencao/skills/devops/linux-remote-access-maintenance/SKILL.md) | `devops` | Maintain Linux remote-access clients such as AnyDesk, including clean uninstall/reinstall workflows, service validation, and preserving user-owned files. |
+| [`monitoring-dashboard-iteration`](.hermes/profiles/manutencao/skills/devops/monitoring-dashboard-iteration/SKILL.md) | `devops` | Iteratively build and refine operational monitoring/troubleshooting dashboards with verified visual layout, live app deployment, and user-directed one-block-at-a-time sizing changes. |
 | [`password-vault-ops`](.hermes/profiles/manutencao/skills/devops/password-vault-ops/SKILL.md) | `devops` | Use when setting up, operating, or integrating a password vault for infrastructure credentials, especially Bitwarden/Vaultwarden, Docker self-hosting, Tailscale HTTPS access, backups, and safe agent workflows around secr... |
+| [`remote-docker-webapp-maintenance`](.hermes/profiles/manutencao/skills/devops/remote-docker-webapp-maintenance/SKILL.md) | `devops` | Maintain small web applications running in Docker on remote SSH hosts: locate containers/source binds, make safe edits, add lightweight API/UI features, restart containers, and verify with HTTP/API checks. |
+| [`ssh-access-management`](.hermes/profiles/manutencao/skills/devops/ssh-access-management/SKILL.md) | `devops` | Manage SSH access for remote servers: create local keypairs, configure ssh-agent and ~/.ssh/config aliases, authorize keys with ssh-copy-id, and verify passwordless access safely. |
+| [`zabbix-dashboard-maintenance`](.hermes/profiles/manutencao/skills/devops/zabbix-dashboard-maintenance/SKILL.md) | `devops` | Maintain and troubleshoot Zabbix-backed operational dashboards, especially equipment troubleshooting pages with live API data, visual iteration, and Radwin RF counters. |
 | [`zabbix-monitoring-audits`](.hermes/profiles/manutencao/skills/devops/zabbix-monitoring-audits/SKILL.md) | `devops` | Audit Zabbix monitoring configuration for duplicate/same-function items, template overlap, Grafana usage risk, and safe read-only recommendations before cleanup. Use when Ryan asks to analyze duplicated Zabbix items, ite... |
+| [`zabbix-rf-dashboard-maintenance`](.hermes/profiles/manutencao/skills/devops/zabbix-rf-dashboard-maintenance/SKILL.md) | `devops` | Maintain and iterate live Zabbix RF/TMU troubleshooting dashboards, including visual layout verification, RF counter persistence, refresh tuning, and user-specific telecom dashboard presentation preferences. |
+| [`zabbix-snmp-template-extensions`](.hermes/profiles/manutencao/skills/devops/zabbix-snmp-template-extensions/SKILL.md) | `devops` | Extend Zabbix SNMP templates with master/dependent items, preprocessing, and verification for compact or tabular SNMP payloads. |
 | [`dogfood`](.hermes/profiles/manutencao/skills/dogfood/SKILL.md) | `dogfood` | Exploratory QA of web apps: find bugs, evidence, reports. |
 | [`himalaya`](.hermes/profiles/manutencao/skills/email/himalaya/SKILL.md) | `email` | Himalaya CLI: IMAP/SMTP email from terminal. |
 | [`expo-mobile-dev`](.hermes/profiles/manutencao/skills/expo-mobile-dev/SKILL.md) | `expo-mobile-dev` | Opinionated, step-by-step workflow for starting a new React Native + Expo mobile app — gathers the app's name, purpose, and target region (China mainland vs international), scaffolds with `pnpm create expo-app --template... |
@@ -204,6 +238,7 @@ Total de skills: **218**
 | [`vmware-ops`](.hermes/profiles/manutencao/skills/forumtelecom/vmware-ops/SKILL.md) | `forumtelecom` | Senior VMware vSphere/vCenter/ESXi virtualization engineer for ISP/MSP and datacenter operations. Use when the user asks to diagnose, audit, configure, or operate VMware environments via vCenter REST API, VI/JSON, SOAP/p... |
 | [`web-development-design-ops`](.hermes/profiles/manutencao/skills/forumtelecom/web-development-design-ops/SKILL.md) | `forumtelecom` | Use when the user asks to create, improve, audit, or deploy high-quality custom websites, landing pages, institutional pages, dashboards, portals, or exclusive web interfaces with strong design, performance, SEO, accessi... |
 | [`zabbix-ops`](.hermes/profiles/manutencao/skills/forumtelecom/zabbix-ops/SKILL.md) | `forumtelecom` | Senior Zabbix engineer for monitoring infrastructure (network devices, servers, containers) and creating templates programmatically while respecting API rate limits. Use when the user asks to query, configure, or trouble... |
+| [`full-output-enforcement`](.hermes/profiles/manutencao/skills/full-output-enforcement/SKILL.md) | `full-output-enforcement` | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output. |
 | [`codebase-inspection`](.hermes/profiles/manutencao/skills/github/codebase-inspection/SKILL.md) | `github` | Inspect codebases w/ pygount: LOC, languages, ratios. |
 | [`github-auth`](.hermes/profiles/manutencao/skills/github/github-auth/SKILL.md) | `github` | GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login. |
 | [`github-code-review`](.hermes/profiles/manutencao/skills/github/github-code-review/SKILL.md) | `github` | Review PRs: diffs, inline comments via gh or REST. |
@@ -212,11 +247,18 @@ Total de skills: **218**
 | [`github-repo-management`](.hermes/profiles/manutencao/skills/github/github-repo-management/SKILL.md) | `github` | Clone/create/fork repos; manage remotes, releases. |
 | [`github-skill-pack-setup`](.hermes/profiles/manutencao/skills/github/github-skill-pack-setup/SKILL.md) | `github` | Use when a user wants Hermes connected to GitHub for repo operations and wants to discover, clone, or install Hermes-compatible skill packs from GitHub repositories. Covers SSH + gh authentication, no-sudo gh install, re... |
 | [`hermes-skill-library-sync`](.hermes/profiles/manutencao/skills/github/hermes-skill-library-sync/SKILL.md) | `github` | Sync Hermes local skill libraries with a GitHub repository: inspect installed skills, pull upstream updates, copy local skills into a versioned repo, scan for secrets, generate a catalog, commit, push, and verify. |
+| [`gpt-taste`](.hermes/profiles/manutencao/skills/gpt-taste/SKILL.md) | `gpt-taste` | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP Scro... |
 | [`hermes-desktop-plugins`](.hermes/profiles/manutencao/skills/hermes-desktop-plugins/SKILL.md) | `hermes-desktop-plugins` | Write desktop app plugins that add UI panes and commands. |
+| [`high-end-visual-design`](.hermes/profiles/manutencao/skills/high-end-visual-design/SKILL.md) | `high-end-visual-design` | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look che... |
+| [`image-to-code`](.hermes/profiles/manutencao/skills/image-to-code/SKILL.md) | `image-to-code` | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In C... |
+| [`imagegen-frontend-mobile`](.hermes/profiles/manutencao/skills/imagegen-frontend-mobile/SKILL.md) | `imagegen-frontend-mobile` | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, s... |
+| [`imagegen-frontend-web`](.hermes/profiles/manutencao/skills/imagegen-frontend-web/SKILL.md) | `imagegen-frontend-web` | Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections pro... |
+| [`industrial-brutalist-ui`](.hermes/profiles/manutencao/skills/industrial-brutalist-ui/SKILL.md) | `industrial-brutalist-ui` | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, ... |
 | [`gif-search`](.hermes/profiles/manutencao/skills/media/gif-search/SKILL.md) | `media` | Search/download GIFs from Tenor via curl + jq. |
 | [`heartmula`](.hermes/profiles/manutencao/skills/media/heartmula/SKILL.md) | `media` | HeartMuLa: Suno-like song generation from lyrics + tags. |
 | [`songsee`](.hermes/profiles/manutencao/skills/media/songsee/SKILL.md) | `media` | Audio spectrograms/features (mel, chroma, MFCC) via CLI. |
 | [`youtube-content`](.hermes/profiles/manutencao/skills/media/youtube-content/SKILL.md) | `media` | YouTube transcripts to summaries, threads, blogs. |
+| [`minimalist-ui`](.hermes/profiles/manutencao/skills/minimalist-ui/SKILL.md) | `minimalist-ui` | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows. |
 | [`huggingface-hub`](.hermes/profiles/manutencao/skills/mlops/huggingface-hub/SKILL.md) | `mlops` | HuggingFace hf CLI: search/download/upload models, datasets. |
 | [`evaluating-llms-harness`](.hermes/profiles/manutencao/skills/mlops/evaluation/lm-evaluation-harness/SKILL.md) | `mlops/evaluation` | lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.). |
 | [`weights-and-biases`](.hermes/profiles/manutencao/skills/mlops/evaluation/weights-and-biases/SKILL.md) | `mlops/evaluation` | W&B: log ML experiments, sweeps, model registry, dashboards. |
@@ -227,6 +269,12 @@ Total de skills: **218**
 | [`obsidian`](.hermes/profiles/manutencao/skills/note-taking/obsidian/SKILL.md) | `note-taking` | Read, search, create, and edit notes in the Obsidian vault. |
 | [`obsidian-artifact-workflows`](.hermes/profiles/manutencao/skills/note-taking/obsidian-artifact-workflows/SKILL.md) | `note-taking` | Create and maintain practical Obsidian notes from chat artifacts, uploaded documents, command references, migration steps, and translated material; write detailed content to the vault while replying briefly with the note... |
 | [`obsidian-project-documentation`](.hermes/profiles/manutencao/skills/note-taking/obsidian-project-documentation/SKILL.md) | `note-taking` | Document Ryan's project conversations into Obsidian as an organized project knowledge base, with maps, evolution logs, requirements, research notes, decisions, and next actions. |
+| [`playwright-ci`](.hermes/profiles/manutencao/skills/playwright-skill/ci/SKILL.md) | `playwright-skill` | Production-ready CI/CD configurations for Playwright — GitHub Actions, GitLab CI, CircleCI, Azure DevOps, Jenkins, Docker, parallel sharding, reporting, code coverage, and global setup/teardown. |
+| [`playwright-cli`](.hermes/profiles/manutencao/skills/playwright-skill/playwright-cli/SKILL.md) | `playwright-skill` | Automates browser interactions for testing and validating your own web applications using playwright-cli. Use when you need terminal-first browser control for navigation, form filling, screenshots, tracing, bound browser... |
+| [`playwright-core`](.hermes/profiles/manutencao/skills/playwright-skill/core/SKILL.md) | `playwright-skill` | Battle-tested Playwright patterns for writing and debugging reliable E2E, API, component, visual, accessibility, and security tests. Use when you need locator strategy, assertions, fixtures, network mocking, auth flows, ... |
+| [`playwright-migration`](.hermes/profiles/manutencao/skills/playwright-skill/migration/SKILL.md) | `playwright-skill` | Step-by-step migration guides for moving to Playwright from Cypress or Selenium/WebDriver — command mappings, architecture changes, and incremental adoption strategies. |
+| [`playwright-pom`](.hermes/profiles/manutencao/skills/playwright-skill/pom/SKILL.md) | `playwright-skill` | Page Object Model patterns for Playwright — when to use POM, how to structure page objects, and when fixtures or helpers are a better fit. |
+| [`playwright-skill`](.hermes/profiles/manutencao/skills/playwright-skill/SKILL.md) | `playwright-skill` | Battle-tested Playwright patterns for writing, debugging, and scaling reliable test suites. Use when you need guidance for E2E, API, component, visual, accessibility, or security testing, plus CI/CD, CLI automation, page... |
 | [`postgres-best-practices`](.hermes/profiles/manutencao/skills/postgres-best-practices/SKILL.md) | `postgres-best-practices` | Best practices and guidelines for working with Postgres. Covers schema design, indexing strategies, query optimization, migrations, and common pitfalls. Use when writing SQL, designing database schemas, optimizing querie... |
 | [`powerbi-expert`](.hermes/profiles/manutencao/skills/powerbi-expert/SKILL.md) | `powerbi-expert` | Expert-level Power BI, DAX, M language, data modeling, Power Query, report design, and paginated reports |
 | [`powerbi-modeling`](.hermes/profiles/manutencao/skills/powerbi-modeling/SKILL.md) | `powerbi-modeling` | Power BI semantic modeling assistant for building optimized data models. Use when working with Power BI semantic models, creating measures, designing star schemas, configuring relationships, implementing RLS, or optimizi... |
@@ -254,6 +302,7 @@ Total de skills: **218**
 | [`react-native-clean-pattern`](.hermes/profiles/manutencao/skills/react-native-clean-pattern/SKILL.md) | `react-native-clean-pattern` | Clawhub master skill for Expo/React Native. Production-grade patterns: MVC-Lite, RTL-First, Centralized Hook Styles, Zero-Any TS, and Sentry-Integrated Logging. |
 | [`clawhub-mobile`](.hermes/profiles/manutencao/skills/react-native-clean-pattern/.agents/skills/clawhub-mobile/SKILL.md) | `react-native-clean-pattern/.agents/skills` | Clawhub master skill for Expo/React Native. Production-grade patterns: MVC-Lite, RTL-First, Centralized Hook Styles, Zero-Any TS, and Sentry-Integrated Logging. |
 | [`react-native-logs-cli`](.hermes/profiles/manutencao/skills/react-native-logs-cli/SKILL.md) | `react-native-logs-cli` | Use rn-logs to read React Native Metro logs via CDP without MCP overhead. Default output is plain text and safe for non-interactive agent runs. |
+| [`redesign-existing-projects`](.hermes/profiles/manutencao/skills/redesign-existing-projects/SKILL.md) | `redesign-existing-projects` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla... |
 | [`arxiv`](.hermes/profiles/manutencao/skills/research/arxiv/SKILL.md) | `research` | Search arXiv papers by keyword, author, category, or ID. |
 | [`blogwatcher`](.hermes/profiles/manutencao/skills/research/blogwatcher/SKILL.md) | `research` | Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool. |
 | [`llm-wiki`](.hermes/profiles/manutencao/skills/research/llm-wiki/SKILL.md) | `research` | Karpathy's LLM Wiki: build/query interlinked markdown KB. |
@@ -264,6 +313,7 @@ Total de skills: **218**
 | [`xurl`](.hermes/profiles/manutencao/skills/social-media/xurl/SKILL.md) | `social-media` | X/Twitter via xurl CLI: post, search, DM, media, v2 API. |
 | [`hermes-agent-skill-authoring`](.hermes/profiles/manutencao/skills/software-development/hermes-agent-skill-authoring/SKILL.md) | `software-development` | Author in-repo SKILL.md: frontmatter, validator, structure, and writing-quality principles. |
 | [`node-inspect-debugger`](.hermes/profiles/manutencao/skills/software-development/node-inspect-debugger/SKILL.md) | `software-development` | Debug Node.js via --inspect + Chrome DevTools Protocol CLI. |
+| [`operational-dashboard-refinement`](.hermes/profiles/manutencao/skills/software-development/operational-dashboard-refinement/SKILL.md) | `software-development` | Refine operational monitoring dashboards from user visual feedback, with live verification, high-contrast light/dark theming, Zabbix/Radwin data-counter checks, and reusable QA discipline. |
 | [`plan`](.hermes/profiles/manutencao/skills/software-development/plan/SKILL.md) | `software-development` | Plan mode: write an actionable markdown plan to .hermes/plans/, no execution. Bite-sized tasks, exact paths, complete code. |
 | [`python-debugpy`](.hermes/profiles/manutencao/skills/software-development/python-debugpy/SKILL.md) | `software-development` | Debug Python: pdb REPL + debugpy remote (DAP). |
 | [`requesting-code-review`](.hermes/profiles/manutencao/skills/software-development/requesting-code-review/SKILL.md) | `software-development` | Pre-commit review: security scan, quality gates, auto-fix. |
@@ -271,6 +321,20 @@ Total de skills: **218**
 | [`spike`](.hermes/profiles/manutencao/skills/software-development/spike/SKILL.md) | `software-development` | Throwaway experiments to validate an idea before build. |
 | [`systematic-debugging`](.hermes/profiles/manutencao/skills/software-development/systematic-debugging/SKILL.md) | `software-development` | 4-phase root cause debugging: understand bugs before fixing. |
 | [`test-driven-development`](.hermes/profiles/manutencao/skills/software-development/test-driven-development/SKILL.md) | `software-development` | TDD: enforce RED-GREEN-REFACTOR, tests before code. |
+| [`visual-dashboard-iteration`](.hermes/profiles/manutencao/skills/software-development/visual-dashboard-iteration/SKILL.md) | `software-development` | Use when refining operational dashboards from user visual feedback. Enforces one-block-at-a-time resizing, live-page verification, cache/layout checks, and saving reusable lessons instead of claiming CSS-only success. |
+| [`stitch-design-taste`](.hermes/profiles/manutencao/skills/stitch-design-taste/SKILL.md) | `stitch-design-taste` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, ... |
+| [`brainstorming`](.hermes/profiles/manutencao/skills/superpowers/brainstorming/SKILL.md) | `superpowers` | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation. |
+| [`dispatching-parallel-agents`](.hermes/profiles/manutencao/skills/superpowers/dispatching-parallel-agents/SKILL.md) | `superpowers` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
+| [`executing-plans`](.hermes/profiles/manutencao/skills/superpowers/executing-plans/SKILL.md) | `superpowers` | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
+| [`finishing-a-development-branch`](.hermes/profiles/manutencao/skills/superpowers/finishing-a-development-branch/SKILL.md) | `superpowers` | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup |
+| [`receiving-code-review`](.hermes/profiles/manutencao/skills/superpowers/receiving-code-review/SKILL.md) | `superpowers` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind ... |
+| [`requesting-code-review`](.hermes/profiles/manutencao/skills/superpowers/requesting-code-review/SKILL.md) | `superpowers` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| [`subagent-driven-development`](.hermes/profiles/manutencao/skills/superpowers/subagent-driven-development/SKILL.md) | `superpowers` | Use when executing implementation plans with independent tasks in the current session |
+| [`systematic-debugging`](.hermes/profiles/manutencao/skills/superpowers/systematic-debugging/SKILL.md) | `superpowers` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [`test-driven-development`](.hermes/profiles/manutencao/skills/superpowers/test-driven-development/SKILL.md) | `superpowers` | Use when implementing any feature or bugfix, before writing implementation code |
+| [`using-git-worktrees`](.hermes/profiles/manutencao/skills/superpowers/using-git-worktrees/SKILL.md) | `superpowers` | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback |
+| [`verification-before-completion`](.hermes/profiles/manutencao/skills/superpowers/verification-before-completion/SKILL.md) | `superpowers` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions a... |
+| [`writing-plans`](.hermes/profiles/manutencao/skills/superpowers/writing-plans/SKILL.md) | `superpowers` | Use when you have a spec or requirements for a multi-step task, before touching code |
 | [`wps-ppt-automation`](.hermes/profiles/manutencao/skills/tiangong-wps-ppt-automation/SKILL.md) | `tiangong-wps-ppt-automation` | Automate common PowerPoint/WPS Presentation operations on Windows via COM (read text/notes/outline, export PDF/images, replace text, insert/delete slides, unify font/size/theme, extract images/media). Use for single-pres... |
 | [`UX`](.hermes/profiles/manutencao/skills/ux/SKILL.md) | `ux` | Design and analyze user experiences that are intuitive, efficient, and aligned with user mental models. |
 | [`winui-app`](.hermes/profiles/manutencao/skills/winui-app/SKILL.md) | `winui-app` | Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use ... |
