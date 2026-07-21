@@ -4,7 +4,6 @@ Repositório público com skills do Hermes Agent organizadas para reutilização
 
 ## Conteúdo
 
-- Skills do perfil `manutencao` do Ryan.
 - Catálogo em Markdown: [SKILLS-CATALOG.md](SKILLS-CATALOG.md)
 - Total de skills versionadas: **218**
 
