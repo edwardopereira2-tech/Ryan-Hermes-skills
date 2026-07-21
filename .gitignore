@@ -1,0 +1,23 @@
+# Hermes runtime/cache/state files
+.hermes/**/skills/.hub/
+.hermes/**/skills/.curator_backups/
+.hermes/**/skills/.usage.json
+.hermes/**/skills/.usage.json.lock
+.hermes/**/skills/.curator_state
+.hermes/**/skills/.bundled_manifest
+
+# Secrets and environment files
+.env
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.gpg
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
